@@ -5,7 +5,7 @@ This public repository contains **only release assets** for RDPowerPlus. The app
 ## Install / update
 
 - RDPowerPlus checks the latest release automatically at startup.
-- When a newer version exists, it downloads the signed release installer, verifies its SHA-256 checksum and launches the installer.
+- When a newer version exists, it downloads the official release installer, verifies its SHA-256 checksum and launches the installer.
 - Each release includes the RDPowerPlus.exe installer and RDPowerPlus.exe.sha256.
 - The release notes include the same SHA-256 value.
 
